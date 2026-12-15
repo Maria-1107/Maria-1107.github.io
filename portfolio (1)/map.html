@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<title>MAP Monitoring System | Maria Rexcy</title><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"background":"#141313","surface-variant":"#353434","surface":"#141313","primary-fixed":"#d1e4ff","outline-variant":"#404752","on-error":"#690005","surface-container-low":"#1c1b1b","on-tertiary":"#482900","primary-container":"#3da5ff","on-tertiary-fixed-variant":"#673d00","surface-container-high":"#2a2a2a","surface-tint":"#9dcaff","secondary-fixed":"#e7e1e1","on-surface":"#e5e2e1","on-secondary-fixed-variant":"#494646","tertiary-fixed-dim":"#ffb869","surface-container":"#201f1f","surface-container-lowest":"#0e0e0e","on-background":"#e5e2e1","inverse-primary":"#0062a2","inverse-on-surface":"#313030","on-secondary-fixed":"#1d1b1b","primary-fixed-dim":"#9dcaff","surface-dim":"#141313","outline":"#89919d","secondary":"#cac5c5","secondary-container":"#494646","on-tertiary-fixed":"#2c1700","error":"#ffb4ab","on-secondary-container":"#b9b4b4","on-primary-container":"#003962","surface-bright":"#3a3939","primary":"#9dcaff","tertiary":"#ffb869","on-primary-fixed-variant":"#00497b","tertiary-fixed":"#ffdcbb","on-primary":"#003257","tertiary-container":"#e48c00","on-error-container":"#ffdad6","inverse-surface":"#e5e2e1","on-surface-variant":"#bfc7d4","on-secondary":"#323030","on-primary-fixed":"#001d35","on-tertiary-container":"#522f00","secondary-fixed-dim":"#cac5c5","surface-container-highest":"#353434","error-container":"#93000a"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"space-xl":"3rem","margin":"3rem","gutter":"1.5rem","space-lg":"1.75rem","space-sm":"0.5rem","space-md":"1rem","space-xs":"0.25rem","gutter-sm":"1rem","margin-sm":"1.25rem"},fontFamily:{"headline-xl":["Syne"],"headline-lg":["Syne"],"headline-xl-mobile":["Syne"],"body-lg":["Inter"],"label-lg":["JetBrains Mono"],"body-md":["Inter"],"headline-md":["Syne"],"label-sm":["JetBrains Mono"],"body-sm":["Inter"],"headline-sm":["Syne"],"label-md":["JetBrains Mono"],"headline-lg-mobile":["Syne"]},fontSize:{"headline-xl":["64px",{"lineHeight":"72px","letterSpacing":"-0.03em","fontWeight":"800"}],"headline-lg":["44px",{"lineHeight":"52px","letterSpacing":"-0.025em","fontWeight":"700"}],"headline-xl-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.04em","fontWeight":"500"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"headline-sm":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.06em","fontWeight":"500"}],"headline-lg-mobile":["30px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface min-h-screen relative selection:bg-primary-container selection:text-on-primary"><div class="fixed inset-0 pointer-events-none z-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(61,165,255,0.06),rgba(20,19,19,0))] bg-gradient-to-br from-background via-surface-container-lowest to-surface-container-low"><svg class="absolute inset-0 w-full h-full opacity-[0.05]" xmlns="http://www.w3.org/2000/svg"><defs><pattern height="120" id="circuit-grid" patternunits="userSpaceOnUse" width="120"><path d="M 10 10 L 40 10 L 50 20 L 90 20 M 60 50 L 60 80 L 70 90 L 110 90 M 20 60 L 20 100 L 30 110 L 45 110" fill="none" stroke="#9dcaff" stroke-width="1"></path><circle cx="10" cy="10" fill="#9dcaff" r="2"></circle><circle cx="90" cy="20" fill="#9dcaff" r="2"></circle><circle cx="110" cy="90" fill="#9dcaff" r="2"></circle><circle cx="45" cy="110" fill="#9dcaff" r="2"></circle><circle cx="75" cy="60" fill="#e48c00" r="1.5"></circle></pattern></defs><rect fill="url(#circuit-grid)" height="100%" width="100%"></rect></svg></div><header class="fixed top-0 left-0 right-0 z-50 pt-space-sm px-margin-sm md:px-margin"><div class="h-16 max-w-[1440px] mx-auto px-space-md md:px-space-lg flex items-center justify-between bg-surface-container-lowest/80 backdrop-blur-xl rounded-full shadow-[0_4px_24px_rgba(0,0,0,0.4)]"><div class="flex items-center gap-space-sm"><a class="font-headline-sm text-headline-sm tracking-tight text-on-surface hover:text-primary transition-colors flex items-center gap-space-xs" data-path="work" href="index.html"><span class="w-2 h-2 rounded-full bg-primary-container shadow-[0_0_10px_rgba(61,165,255,0.8)]"></span><span>Maria Rexcy</span></a></div><nav class="hidden md:flex items-center gap-space-lg px-space-lg py-space-xs rounded-full bg-surface-container-low/60 backdrop-blur-md" data-active-classes="text-primary font-label-md"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors tracking-widest uppercase" data-path="work" href="index.html#work">Work</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors tracking-widest uppercase" data-path="service" href="index.html#service">Service</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors tracking-widest uppercase" data-path="experience" href="index.html#experience">Experience</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors tracking-widest uppercase" data-path="contact" href="index.html#contact">Contact</a></nav><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high hover:bg-surface-variant text-primary hover:text-primary-fixed transition-colors font-label-md text-label-md" data-path="work" href="index.html#work"><span class="material-symbols-outlined text-[16px]">arrow_back</span><span>Back to projects</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative z-10 w-full pt-16"><div class="max-w-[1440px] mx-auto px-margin-sm md:px-margin min-h-[calc(100vh-14rem)]"><div class="flex flex-col w-full text-on-surface">
+<!-- 1. PROJECT HEADER -->
+<section class="flex flex-col pt-space-md pb-space-lg">
+<div class="flex flex-wrap items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-space-sm">
+<span class="text-primary-container">PROJ // 04</span>
+<span class="text-outline">/</span>
+<span>COMMERCE INTELLIGENCE</span>
+<span class="text-outline">/</span>
+<span class="text-primary">ACTIVE AUDIT PIPELINE</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight max-w-4xl">
+      MAP monitoring system
+    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mt-space-sm mb-space-md leading-relaxed">
+      Automated compliance crawler and anomaly detection pipeline auditing Minimum Advertised Price (MAP) violations across e-commerce distributors.
+    </p>
+<!-- Tag Pills -->
+<div class="flex flex-wrap items-center gap-space-xs">
+<div class="flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container-high shadow-sm shadow-primary/10">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span class="font-label-md text-label-md text-on-surface tracking-wider">Python</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container-high shadow-sm shadow-primary/10">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-label-md text-label-md text-on-surface tracking-wider">Pandas</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container-high shadow-sm shadow-primary/10">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-fixed-dim"></span>
+<span class="font-label-md text-label-md text-on-surface tracking-wider">Automation</span>
+</div>
+</div>
+</section>
+<!-- 2. DEMO VIDEO FRAME & TELEMETRY PREVIEW -->
+<section class="flex flex-col my-space-md">
+<div class="relative w-full aspect-video rounded-2xl bg-surface-container-lowest overflow-hidden shadow-2xl flex flex-col justify-between p-space-md md:p-space-lg">
+<!-- Top Diagnostic HUD Bar -->
+<div class="flex items-center justify-between w-full z-10 font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex items-center gap-space-sm">
+<span class="flex h-2 w-2 relative">
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span>
+</span>
+<span class="tracking-widest uppercase text-on-surface">SYS_STREAM // RUNTIME_ACTIVE</span>
+<span class="text-outline">::</span>
+<span class="hidden sm:inline">CRON: */15 * * * *</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="text-primary tracking-widest font-label-sm">BUFFER_INGEST: 100%</span>
+<span class="bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">NODE_08_ONLINE</span>
+</div>
+</div>
+<!-- Center Play Overlay & Technical Wireframe Graphic -->
+<div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none z-20">
+<!-- Play Button Target -->
+<div class="pointer-events-auto group cursor-pointer flex flex-col items-center gap-space-sm">
+<div class="w-20 h-20 rounded-full bg-surface-container-high/90 flex items-center justify-center shadow-xl shadow-primary-container/20 group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-primary-container text-4xl ml-1" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+<span class="font-label-sm text-label-sm tracking-widest text-on-surface uppercase group-hover:text-primary transition-colors">
+            Demo video
+          </span>
+</div>
+</div>
+<!-- Background Data Table Visualization (Automated Discrepancy Report) -->
+<div class="absolute inset-x-space-md bottom-space-md top-14 rounded-xl bg-surface-container-low/70 overflow-hidden flex flex-col pointer-events-none opacity-40">
+<!-- Mock Telemetry Header -->
+<div class="grid grid-cols-6 px-space-md py-space-xs bg-surface-container font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase">
+<div>SKU / IDENTIFIER</div>
+<div>PLATFORM</div>
+<div>AGREED MAP</div>
+<div>DETECTED PRICE</div>
+<div>VARIANCE</div>
+<div class="text-right">AUDIT STATUS</div>
+</div>
+<!-- Mock Data Rows -->
+<div class="flex flex-col font-label-sm text-label-sm divide-y-0 text-on-surface">
+<div class="grid grid-cols-6 px-space-md py-space-xs bg-surface-container-low/40 items-center">
+<span class="text-primary">SKU-A992-BLK</span>
+<span>Amazon Prime</span>
+<span>$349.00</span>
+<span class="text-error font-medium">$299.99</span>
+<span class="text-error">-$49.01 (-14.0%)</span>
+<span class="text-right"><span class="px-2 py-0.5 rounded bg-error-container text-error text-[10px]">VIOLATION</span></span>
+</div>
+<div class="grid grid-cols-6 px-space-md py-space-xs bg-surface-container/20 items-center">
+<span class="text-primary">SKU-T104-SLV</span>
+<span>Walmart Marketplace</span>
+<span>$129.50</span>
+<span class="text-error font-medium">$109.00</span>
+<span class="text-error">-$20.50 (-15.8%)</span>
+<span class="text-right"><span class="px-2 py-0.5 rounded bg-error-container text-error text-[10px]">VIOLATION</span></span>
+</div>
+<div class="grid grid-cols-6 px-space-md py-space-xs bg-surface-container-low/40 items-center">
+<span class="text-primary">SKU-K840-WHT</span>
+<span>Target Direct</span>
+<span>$599.00</span>
+<span class="text-on-surface">$599.00</span>
+<span class="text-on-surface-variant">$0.00 (0.0%)</span>
+<span class="text-right"><span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant text-[10px]">COMPLIANT</span></span>
+</div>
+<div class="grid grid-cols-6 px-space-md py-space-xs bg-surface-container/20 items-center">
+<span class="text-primary">SKU-E219-PRO</span>
+<span>Amazon Marketplace</span>
+<span>$84.99</span>
+<span class="text-error font-medium">$69.95</span>
+<span class="text-error">-$15.04 (-17.7%)</span>
+<span class="text-right"><span class="px-2 py-0.5 rounded bg-error-container text-error text-[10px]">VIOLATION</span></span>
+</div>
+</div>
+</div>
+<!-- Bottom Frame Footer Indicator -->
+<div class="flex items-center justify-between w-full z-10 font-label-sm text-label-sm text-on-surface-variant">
+<span>ENGINE: BS4+REQUESTS // VECTOR PARSER</span>
+<span>LATENCY: 42ms // DB_COMMIT: SUCCESS</span>
+</div>
+</div>
+<!-- Caption -->
+<div class="flex items-center gap-space-xs mt-space-sm px-space-xs text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px] text-primary-container">info</span>
+<span>Demo of the working project</span>
+</div>
+</section>
+<!-- 3. OVERVIEW -->
+<section class="flex flex-col my-space-lg pt-space-md">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">[ SECTION 01 ]</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-sm">
+      Overview
+    </h2>
+<div class="p-space-lg rounded-xl bg-surface-container-low shadow-sm">
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+        Brand manufacturers suffer severe retailer friction and margin erosion when unauthorized sellers breach Minimum Advertised Price (MAP) agreements. The objective was to engineer an automated scheduled telemetry system to ingest pricing across major online marketplaces, detect price drops below threshold, and trigger instantaneous compliance violation notifications.
+      </p>
+</div>
+</section>
+<!-- 4. HOW IT WORKS -->
+<section class="flex flex-col my-space-lg">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">[ SECTION 02 ]</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-lg">
+      How it works
+    </h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md w-full">
+<!-- Step 01 -->
+<div class="flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-low shadow-sm">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-headline-md text-headline-md text-primary-container">01</span>
+<span class="material-symbols-outlined text-primary-container text-2xl">sync_alt</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">
+            Distributed Marketplace Scraping
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Headless Python crawlers with proxy rotation query SKU catalogs across multi-vendor channels on automated crontab schedules.
+          </p>
+</div>
+<div class="mt-space-lg pt-space-xs font-label-sm text-label-sm text-primary tracking-widest uppercase">
+          PIPELINE // HARVEST
+        </div>
+</div>
+<!-- Step 02 -->
+<div class="flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-low shadow-sm">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-headline-md text-headline-md text-primary">02</span>
+<span class="material-symbols-outlined text-primary text-2xl">analytics</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">
+            Pandas Discrepancy Pipeline
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Ingests pricing feeds, standardizes currency formats, and executes vectorised comparisons against agreed MAP contract thresholds in Pandas.
+          </p>
+</div>
+<div class="mt-space-lg pt-space-xs font-label-sm text-label-sm text-primary tracking-widest uppercase">
+          CORE // VECTOR ANALYSIS
+        </div>
+</div>
+<!-- Step 03 -->
+<div class="flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-low shadow-sm">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-headline-md text-headline-md text-primary-fixed-dim">03</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-2xl">notification_important</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">
+            Instant Anomaly Dispatch &amp; Audit Logging
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Flags delinquent sellers, archives snapshot evidence for legal audit trails, and triggers automated Slack and email alerts.
+          </p>
+</div>
+<div class="mt-space-lg pt-space-xs font-label-sm text-label-sm text-primary-fixed-dim tracking-widest uppercase">
+          DISPATCH // REAL-TIME WEBHOOK
+        </div>
+</div>
+</div>
+</section>
+<!-- 5. TECH STACK -->
+<section class="flex flex-col my-space-lg">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">[ SECTION 03 ]</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-md">
+      Tech stack
+    </h2>
+<div class="flex flex-wrap items-center gap-space-xs">
+<div class="px-4 py-2 rounded bg-surface-container font-label-md text-label-md text-on-surface shadow-sm">
+        Python
+      </div>
+<div class="px-4 py-2 rounded bg-surface-container font-label-md text-label-md text-on-surface shadow-sm">
+        Pandas
+      </div>
+<div class="px-4 py-2 rounded bg-surface-container font-label-md text-label-md text-on-surface shadow-sm">
+        Automation
+      </div>
+<div class="px-4 py-2 rounded bg-surface-container font-label-md text-label-md text-on-surface shadow-sm">
+        BeautifulSoup
+      </div>
+<div class="px-4 py-2 rounded bg-surface-container font-label-md text-label-md text-on-surface shadow-sm">
+        Requests
+      </div>
+<div class="px-4 py-2 rounded bg-surface-container font-label-md text-label-md text-on-surface shadow-sm">
+        Cron
+      </div>
+<div class="px-4 py-2 rounded bg-surface-container font-label-md text-label-md text-on-surface shadow-sm">
+        SQLite
+      </div>
+</div>
+</section>
+<!-- 6. RESULTS -->
+<section class="flex flex-col my-space-lg">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">[ SECTION 04 ]</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-md">
+      Results
+    </h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md w-full">
+<!-- Metric 1 -->
+<div class="flex flex-col p-space-lg rounded-xl bg-surface-container-low shadow-sm">
+<div class="font-headline-xl text-headline-xl text-primary-container tracking-tight">
+          15,000+
+        </div>
+<div class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+          Daily SKU price audits
+        </div>
+<div class="mt-space-md flex items-center gap-space-xs text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Continuous ingestion</span>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="flex flex-col p-space-lg rounded-xl bg-surface-container-low shadow-sm">
+<div class="font-headline-xl text-headline-xl text-primary tracking-tight">
+          100%
+        </div>
+<div class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+          Automated violation detection
+        </div>
+<div class="mt-space-md flex items-center gap-space-xs text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Zero manual scanning</span>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="flex flex-col p-space-lg rounded-xl bg-surface-container-low shadow-sm">
+<div class="font-headline-xl text-headline-xl text-primary-fixed-dim tracking-tight">
+          4.2x
+        </div>
+<div class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+          Faster audit cycle than manual review
+        </div>
+<div class="mt-space-md flex items-center gap-space-xs text-primary-fixed-dim font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">speed</span>
+<span>Sub-minute alerts</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. LINKS & ACTIONS -->
+<section class="flex flex-wrap items-center gap-space-md my-space-lg pt-space-xs">
+<!-- View Code -->
+<a class="h-10 px-space-md flex items-center gap-space-xs rounded bg-surface-container-high hover:bg-surface-variant text-on-surface hover:text-primary transition-colors font-label-md text-label-md shadow-sm" href="https://github.com/Maria-1107" target="_blank" rel="noopener noreferrer">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+<span>View code on GitHub</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<!-- Watch Demo -->
+<a class="h-10 px-space-md flex items-center gap-space-xs rounded bg-primary-container text-on-primary font-label-md text-label-md shadow-sm hover:brightness-110 transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>Watch full demo</span>
+</a>
+</section>
+<!-- 8. NEXT PROJECT CARD -->
+<section class="flex flex-col my-space-xl">
+<div class="w-full h-px bg-surface-container-highest mb-space-xl"></div>
+<a class="group block w-full p-space-lg rounded-2xl bg-surface-container-low hover:bg-surface-container transition-colors shadow-lg" data-path="work" href="whatsapp.html">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-col max-w-2xl">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-primary tracking-widest uppercase mb-space-xs">
+<span>Next Project</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors tracking-tight">
+            WhatsApp booking assistant
+          </h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+            Multi-day travel reservation assistant integrating WhatsApp Cloud API, Google Calendar &amp; Sheets.
+          </p>
+</div>
+<div class="flex items-center gap-space-sm self-start md:self-center">
+<span class="px-space-md py-space-xs rounded bg-surface-container-high text-on-surface font-label-md text-label-md group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+            Explore Project
+          </span>
+</div>
+</div>
+</a>
+</section>
+</div></div></main><footer class="relative z-10 w-full mt-space-xl bg-surface-container-lowest/80 backdrop-blur-lg"><div class="max-w-[1440px] mx-auto px-margin-sm md:px-margin py-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm font-label-md text-label-md text-on-surface-variant"><span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span><span>© Maria Rexcy, 2026 • All rights reserved</span></div><div class="flex items-center gap-space-lg font-label-md text-label-md"><a class="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-space-xs" href="https://github.com/Maria-1107" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span class="material-symbols-outlined text-[14px]">north_east</span></a><a class="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-space-xs" href="https://www.linkedin.com/in/maria-rexcy-670268281" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span class="material-symbols-outlined text-[14px]">north_east</span></a><a class="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-space-xs" href="mailto:mariarexcy11@gmail.com"><span>Email</span><span class="material-symbols-outlined text-[14px]">alternate_email</span></a></div></div></footer></body></html>
